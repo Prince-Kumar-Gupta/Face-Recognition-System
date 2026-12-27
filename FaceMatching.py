@@ -1,4 +1,4 @@
-#Install all the libraries by pip install <library_name>
+#Install all the libraries by pip install <library_name> on terminal
 import mediapipe as mp
 import cv2
 face=cv2.CascadeClassifier(r"D:\haarcascade_frontalface_default.xml")
