@@ -1,3 +1,4 @@
+#Install all the libraries by pip install <library_name>
 import mediapipe as mp
 import cv2
 face=cv2.CascadeClassifier(r"D:\haarcascade_frontalface_default.xml")
@@ -12,6 +13,7 @@ options = ImageEmbedderOptions(
     quantize=True,)
 t=ImageEmbedder.create_from_options(options)
 mp_image=[]
+#Drop image path in img and img2
 img=cv2.imread(r"xyz.jpg",1)
 img2=cv2.imread(r"abc.jpg",1)
 name=["Payal","Prince"]
