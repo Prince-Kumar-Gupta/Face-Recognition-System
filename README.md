@@ -33,69 +33,6 @@ The system follows these general processing stages:
 4. **Feature Processing:** Processes facial information to generate or obtain features for comparison.
 5. **Face Recognition:** Compares the extracted facial features with previously registered information to identify a person.
 6. **Output:** Displays the recognition result through the application interface.
-
-## Project Structure
-
-```text
-Face-Recognition-System/
-│
-├── main.py
-├── face_detection.py
-├── face_recognition.py
-├── database.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-│
-└── assets/
-    ├── project_demo.png
-    └── project_working.mp4
-```
-
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/Face-Recognition-System.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd Face-Recognition-System
-```
-
-### 3. Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate it:
-
-**Windows:**
-```bash
-venv\Scripts\activate
-```
-
-**Linux/macOS:**
-```bash
-source venv/bin/activate
-```
-
-### 4. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Run the application
-
-```bash
-python main.py
-```
-
 ## Applications
 
 - Automated attendance systems.
@@ -103,8 +40,6 @@ python main.py
 - Smart surveillance applications.
 - Computer vision-based identification.
 - Human-computer interaction.
-
-These are potential applications, not necessarily features implemented in this project.
 
 ## Learning Outcomes
 
