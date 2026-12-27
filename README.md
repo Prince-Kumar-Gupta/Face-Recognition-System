@@ -31,8 +31,8 @@ The system follows these general processing stages:
 2. **Face Detection:** Identifies faces present in the captured frames.
 3. **Facial Landmark Detection:** Uses MediaPipe to extract important facial landmarks and facial information.
 4. **Feature Processing:** Processes facial information to generate or obtain features for comparison.
-5. **Face Recognition:** Compares the extracted facial features with previously registered information to identify a person.
-6. **Output:** Displays the recognition result through the application interface.
+5. **Face Recognition:** Compares the extracted facial features with previously registered information to identify a person.(Cosine Similarity)
+6. **Output:** Displays the recognition result through the User interface.
 ## Applications
 
 - Automated attendance systems.
