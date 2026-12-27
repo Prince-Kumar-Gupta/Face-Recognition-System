@@ -34,8 +34,6 @@ The system follows these general processing stages:
 5. **Face Recognition:** Compares the extracted facial features with previously registered information to identify a person.
 6. **Output:** Displays the recognition result through the application interface.
 
-*Note: The actual feature extraction and matching method depends on the recognition algorithm implemented in the project.*
-
 ## Project Structure
 
 ```text
